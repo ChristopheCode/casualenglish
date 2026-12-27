@@ -8,6 +8,12 @@
   <strong>Learn English irregular verbs interactively.</strong>
 </p>
 
+<p align="center">
+  <a href="https://christophecode.github.io/casualenglish/">Use it in your browser</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.casualenglish.app">Get the Android app</a> ·
+  <a href="https://www.instagram.com/casualenglish__/">Instagram</a>
+</p>
+
 ---
 
 ## 📘 About
@@ -17,20 +23,29 @@
 The project is developed by a small team of IT specialists, designers, and teachers.  
 Our goal is to make English learning easier, clearer, and more engaging.
 
-The project currently focuses on the **frontend development** of the application.
+It is available as a **website** and, since July 2026, as an **Android app** on Google Play.  
+Both are free and need no account.
+
+This repository contains the website.
 
 ---
 
 ## ✨ Features
 
-- **Irregular Verbs Practice** – Learn and practice English irregular verbs through interactive exercises  
-- **Simple and Clean Interface** – Designed to be easy to use for students of all levels  
+- **118 irregular verbs** in 3 levels: Easy, Medium and Hard  
+- **Learn** – Flashcards with the forms of each verb  
+- **Exercises** – Choose the right form in a sentence  
+- **Exam** – 10 questions and a final result  
+- **Tense Rules** – A short reminder of when to use each form  
+- **Dark mode and keyboard navigation**  
+- **Private by design** – Learning progress stays on your device  
 
 ---
 
 ## 🛠 Technology
 
-- **Frontend:** HTML, CSS, JavaScript
+- **Website:** HTML, CSS and JavaScript, with no framework or build tool  
+- **Tests:** Playwright browser tests and security checks on every Pull Request  
 
 ---
 
@@ -41,6 +56,21 @@ The project keeps the irregular verb data in one shared file and uses small Java
 See `docs/architecture.md` for a simple overview of the current architecture.
 
 See `docs/testing.md` for the automated browser test setup.
+
+---
+
+## 🗺 What is next
+
+- [Flashcard review mode](https://github.com/ChristopheCode/casualenglish/issues/16) – review the verbs you find difficult at the right time  
+- [Project sustainability](https://github.com/ChristopheCode/casualenglish/issues/17) – keep the project going without hurting the learning experience  
+
+See all [open issues](https://github.com/ChristopheCode/casualenglish/issues).
+
+---
+
+## 🌱 Open Learning Notes
+
+The thinking behind the project is shared in [Open Learning Notes](https://github.com/ChristopheCode/open-learning-notes): working notes on learning, art and educational design.
 
 ---
 
@@ -60,7 +90,7 @@ To help students improve their English skills with clear, focused, and interacti
 
 ## 🤝 Contributing
 
-We welcome contributions!
+We welcome contributions! Please read `CONTRIBUTING.md` first.
 
 1. Fork the repository  
 2. Create a new branch (e.g. `casualenglish/add-new-verb-list`)  
