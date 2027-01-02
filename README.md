@@ -104,3 +104,5 @@ We welcome contributions! Please read `CONTRIBUTING.md` first.
 This project is open-source under the **MIT License**.  
 You are free to use, modify, and share the code.  
 See the `LICENSE` file for more details.
+
+Images, icons, and logos are **not** covered by this license. Some come from Flaticon and Freepik, used with a paid subscription, and cannot be reused under the MIT License. See [NOTICE.md](NOTICE.md).
